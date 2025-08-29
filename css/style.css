@@ -1,0 +1,538 @@
+*{
+	margin:0;
+	
+}
+body{
+	padding: 0;
+	margin: 0;
+	overflow-x:hidden;
+    font-family: "Roboto", sans-serif;
+   /* font-family: 'Montserrat', sans-serif; */
+    /* font-family: 'Poppins', sans-serif; */
+	
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+header div.middle ul{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+header div.middle ul li{
+   list-style: none;
+   margin-right: 25px;
+}
+header div.right{
+margin: 0;
+}
+header div.top ul{
+    display: flex;
+    justify-content: space-between;
+}
+header div.top ul li{
+   list-style: none;
+   margin-right: 20px;
+   font-size: 12px;
+}
+header div.bottom{
+    /* margin-left: 10px; */
+    margin-top: 10px;
+ display: flex;
+    justify-content: space-between; 
+}
+header div.bottom input{
+   border: none;
+   background-color: rgba(128, 128, 128, 0.154);
+   padding: 10px 30px;
+}
+
+header div.bottom img{
+    /* width:100%; */
+    max-width: 25px;
+position: relative;
+   right: 10px;
+   margin-right: 10px;
+    object-fit: contain;
+}
+header div.bottom div.image img{
+    width: 100%;
+   position: relative;
+   right: 25px;
+   margin-top: 3px;
+   
+}
+section.spotlight{
+    background-image: url(../images/spotlight.png);
+    height: 650px;
+   
+    color: white;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+   
+}
+section.spotlight h2{
+     position: relative;
+   top: 480px;
+   left: 50px;
+   background-color: black;
+   display:inline-block;
+   font-size: 30px;
+}
+section.spotlight h4{
+     position: relative;
+   top: 480px;
+   left: 50px;
+   margin-top: 10px;
+   margin-bottom: 10px;
+   background-color: black;
+    display:inline-block;
+     font-size: 17px;
+}
+section.spotlight button{
+     position: relative;
+ top: 480px;
+   left: 50px;
+   background-color: black;
+   padding: 5px 30px;
+   color: white;
+   border: 1px solid white;
+   /* text-align: center;
+   align-items: center;
+   text-indent: none; */
+    
+}
+section.spotlight button img{
+     position: relative;
+  
+   left: 10px;
+   top: 8px;
+   background-color: black;
+   width: 25px;
+   /* align-items: center;
+    */
+    
+}
+section.content{
+    padding: 40px 100px;
+}
+section.content div.top{
+    display: flex;
+}
+section.content div.top div.left ul{
+    display: flex;
+}
+section.content div.top div.left ul li{
+   list-style: none;
+   margin-right: 10px;
+   border: 1px solid black;
+   padding: 6px 20px;
+}
+section.content div.top a{
+  text-decoration: none;
+   position: relative;
+   font-weight: 700px;
+   font-size: 20px;
+   left: 750px;
+   color: black;
+   border-bottom:2px solid black;
+}
+section.content div.bottom{
+    overflow-x: auto;
+    white-space:nowrap;
+     
+}
+section.content div.bottom ul{
+    display: flex;
+   padding: 20px;
+
+}
+section.content div.bottom ul li{
+    margin-right: 10px;
+    list-style: none;
+     flex-shrink: 0;
+     flex: 0 0 auto; 
+     
+      
+}
+section.content div.bottom ul li img{
+    width: 300px;
+}
+
+
+section.item{
+    padding: 40px 100px;
+}
+section.item div.top h1{
+ font-size: 30px;
+}
+section.item div.bottom ul{
+    display: flex;
+   padding: 20px;
+
+}
+section.item div.bottom ul li{
+    margin-right: 10px;
+    list-style: none;
+     flex-shrink: 0;
+     flex: 0 0 auto; 
+     
+      
+}
+section.item div.bottom ul li h3{
+  width: 300px; 
+  white-space: none;
+     margin-top: 10px;
+       margin-left: 10px;
+}
+section.item div.bottom ul li h5{
+  width: 270px; 
+  white-space: none;
+     margin-top: 20px;
+     margin-bottom: 50px;
+     color: rgba(12, 12, 12, 0.685);
+      margin-left: 10px;
+      
+}
+section.item div.bottom ul li h4{
+  border-bottom: 2px solid black;
+  display: inline-block;
+ margin-bottom: 10px;
+ margin-left: 10px;
+}
+div.bottom ul li h4.one{
+  margin-top: 50px;
+  
+ 
+}
+div.bottom ul li h4.two{
+  margin-top: 50px;
+
+}
+div.bottom ul li h4.three{
+  margin-top: 50px;
+}
+section.item div.bottom ul li img{
+    width: 300px;
+
+}
+
+section.item div.bottom ul li:hover{
+    border: 1px solid black;
+}
+section.explore{
+    background-image: url(../images/image.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 670px;
+}
+section.explore h2{
+    position: relative;
+    top: 500px;
+    left: 100px;
+    background-color: white;
+    display: inline-block;
+}
+section.explore button{
+    position: relative;
+    top: 550px;
+    right: 90px;
+    background-color: white;
+    display: inline-block;
+    padding: 20px 40px;
+    font-size: 15px;
+    font-weight: bold;
+    border:none;
+}
+section.explore button img{
+    
+    width: 40px;
+    margin-left: 10px;
+}
+section.explore div.back{
+      position: relative;
+    top: 575px;
+    right: 293px;
+    display: inline-block;
+    padding: 25px 100px;
+    border:none;
+     outline: 2px solid white;        
+  outline-offset: 3px; 
+  
+}
+
+section.iconic{
+    padding: 40px 100px;
+     
+}
+
+section.iconic div.top h1{
+ font-size: 30px;
+}
+section.iconic div.bottom ul{
+    display: flex;
+   padding: 20px;
+   overflow-x: auto;
+    white-space:nowrap;
+
+}
+  section.iconic div.bottom ul::-webkit-scrollbar {
+  display: none; 
+}
+section.iconic div.bottom ul li{
+    margin-right: 10px;
+    list-style: none;
+     flex-shrink: 0;
+     flex: 0 0 auto; 
+     
+      
+}
+section.iconic div.bottom ul li h3{
+  width: 10px; 
+  /* white-space: none; */
+     margin-top: 10px;
+       margin-left: 10px;
+}
+section.iconic div.bottom ul li h5{
+  width: 270px; 
+  white-space: none;
+     margin-top: 20px;
+     margin-bottom: 50px;
+     color: rgba(12, 12, 12, 0.685);
+      margin-left: 10px;
+      
+}
+section.iconic div.bottom ul li h4{
+  border-bottom: 2px solid black;
+  display: inline-block;
+ margin-bottom: 10px;
+ margin-left: 10px;
+}
+section.iconic div.bottom ul li img{
+    width: 300px;
+
+}
+
+section.iconic div.bottom ul li:hover{
+    border: 1px solid black;
+}
+
+
+section.intereste{
+    padding: 40px 100px;
+}
+section.intereste div.top h1{
+ font-size: 30px;
+ margin-left: 20px;
+}
+section.intereste div.bottom ul{
+    display: flex;
+   padding: 20px;
+
+}
+section.intereste div.bottom ul li{
+    margin-right: 10px;
+    list-style: none;
+     flex-shrink: 0;
+     flex: 0 0 auto; 
+     
+      
+}
+section.intereste div.bottom ul li img{
+    width: 300px;
+}
+
+section.sports{
+    padding: 40px 100px;
+     
+}
+
+section.sports div.top h1{
+ font-size: 30px;
+}
+section.sports div.bottom ul{
+    display: flex;
+   padding: 20px;
+   overflow-x: auto;
+    white-space:nowrap;
+
+}
+  section.sports div.bottom ul::-webkit-scrollbar {
+  display: none; 
+}
+section.sports div.bottom ul li{
+    margin-right: 10px;
+    list-style: none;
+     flex-shrink: 0;
+     flex: 0 0 auto; 
+     
+      
+}
+section.sports div.bottom ul li h4{
+  border-bottom: 2px solid black;
+  display: inline-block;
+ margin-bottom: 10px;
+ margin-left: 10px;
+}
+section.sports div.bottom ul li img{
+    width: 300px;
+
+}
+
+section.sports div.bottom ul li:hover{
+    border: 1px solid black;
+}
+
+
+
+
+section.popular{
+    padding: 10px 100px;
+     
+}
+
+section.popular div.top h1{
+ font-size: 30px;
+}
+section.popular div.bottom ul{
+    display: flex;
+   padding: 20px;
+   margin-top: 30px;
+
+}
+section.popular div.bottom ul li{
+    margin-right: 10px;
+    list-style: none;
+     
+      
+}
+section.popular div.bottom ul li h3{
+  border-bottom: 1px solid black;
+  display: inline-block;
+ margin-bottom: 10px;
+ margin-left: 10px;
+ font-size: 50px;
+ width: 400px;
+}
+
+section.popular div.bottom ul li h3:hover{
+    border-bottom: 4px solid;
+}
+section.container{
+    display: flex;
+    padding: 60px 100px;
+}
+section.container ul{
+    margin-right: 100px;
+}
+section.container ul li{
+    list-style: none;
+    margin-bottom: 20px;
+}
+section.container ul li.first{
+    width: 200px;
+    font-weight: bolder;
+}
+section.container ul li:hover{
+    text-decoration: underline;
+}
+
+section.about{
+background-color: black;
+color: white;
+
+height:100vh;
+padding: 100px;
+display:flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+
+}
+section.about h1{
+    margin-bottom: 30px;
+    width: 500px;
+    font-size: 25px;
+    text-align: center;
+}
+section.about p{
+    width:550px;
+    position: relative;
+    text-align: center;
+    font-size: 17px;
+}
+section.join{
+    display: flex;
+    background-color: blue;
+    height: 130px;
+    align-items: center;
+    color: white;
+    justify-content: center;
+}
+section.join button{
+    padding: 20px 10px;
+    font-weight: bold;
+    background-color: white;
+    border: none;
+    margin-left: 20px;
+}
+section.join button img{
+    width: 40px;
+}
+section.join div.back{
+      position: relative;
+    right: 178px;
+    top: 5px;
+    display: inline-block;
+    padding: 25px 90px;
+    border:none;
+     outline: 2px solid white;        
+  outline-offset: 3px; 
+  
+}
+section.contain{
+    display: flex;
+    padding: 60px 100px;
+    background-color: black;
+    color: white;
+}
+section.contain ul{
+    margin-right: 100px;
+}
+section.contain ul li{
+    list-style: none;
+    margin-bottom: 20px;
+}
+section.contain ul li.first{
+    width: 200px;
+    font-weight: bolder;
+}
+section.contain ul li:hover{
+    text-decoration: underline;
+}
+footer{
+    height:70px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    
+}
+footer .top ul{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+footer ul li{
+    list-style: none;
+     margin-right: 20px;
+}
+footer ul li:not(:first-child){
+   
+    border-left: 3px solid white;
+    padding-left: 10px;
+}
